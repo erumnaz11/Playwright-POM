@@ -1,0 +1,12 @@
+[
+    {
+        "testName": "Valid Login",
+        "email": "nazerum38@gmail.com",
+        "password": "Password@123"
+    },
+    {
+        "testName": "Invalid Login",
+        "email": "test@gmail.com",
+        "password": "test@123"
+    }
+]
